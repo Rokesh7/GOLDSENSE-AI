@@ -1,74 +1,54 @@
 
-# GoldSense AI
+# 🪙 GoldSense AI
 ### Advanced Gold Market Intelligence & Forecasting Platform
 
-GoldSense AI is a machine-learning research platform designed to analyze gold market data, forecast future gold futures proxy prices, and estimate theoretical Indian 22K and 24K gold metal values.
+GoldSense AI is a machine learning-based research platform designed to analyze historical gold market data, forecast future gold prices across multiple time horizons, and estimate theoretical Indian 22K and 24K gold values.
 
-## Features
+## 🚀 Live Dashboard
+Paste your Streamlit deployment URL here.
 
-- Multi-horizon forecasting: 1, 7, 30 and 90 trading sessions.
-- Market indicators: Gold, USD/INR, Silver, Crude Oil and US 10-Year Yield.
-- 44 engineered model features.
-- Ridge Regression, Random Forest, XGBoost and LightGBM.
-- Ensemble forecasting.
-- SHAP-based model explainability.
-- Isolation Forest anomaly detection.
-- Trend classification.
-- Walk-forward backtesting.
-- Model performance and robustness reports.
-- Indian 22K and 24K theoretical metal-value conversion.
-- Interactive Streamlit dashboard.
+## ✨ Key Features
+- 1, 7, 30 and 90 trading-session forecasts
+- Machine learning model comparison
+- Historical Indian gold price analysis
+- 22K and 24K theoretical price estimation
+- Model performance evaluation
+- Robustness and residual analysis
+- Interactive Streamlit dashboard
 
-## Technology Stack
-
-- Python
-- Pandas and NumPy
-- Scikit-learn
+## 🧠 Machine Learning
+- Random Forest
+- Ridge Regression
 - XGBoost
 - LightGBM
-- SHAP
-- Plotly
-- Streamlit
+- Historical Mean Baseline
 
-## Indian Gold Price Conversion
+## 🛠️ Technology Stack
+Python | Pandas | NumPy | Scikit-learn | XGBoost | LightGBM | Plotly | Streamlit
 
-Theoretical 24K metal value:
+## 📊 Forecasting Horizons
+| Horizon | Period |
+|---|---|
+| Short-term | 1 session |
+| Weekly | 7 sessions |
+| Monthly | 30 sessions |
+| Long-term | 90 sessions |
 
-INR per gram = Gold USD per troy ounce × USD/INR ÷ 31.1034768
+## ⚠️ Important Limitations
+- Forecasts are model estimates, not guaranteed future prices.
+- Gold futures are used as a market proxy, not official Indian retail gold prices.
+- Indian estimates exclude import duty, GST, local premiums and making charges.
+- Historical test forecasts are not live predictions.
+- This project is for educational and research purposes, not investment advice.
 
-Theoretical 22K value:
+## ▶️ Run Locally
 
-22K = 24K × 22/24
-
-These calculations do not include import duties, GST, local premiums, jewellery making charges or other retail costs.
-
-## Model Evaluation
-
-The project uses chronological, purged train-validation-test splits and expanding-window walk-forward backtesting.
-
-Final test metrics are available in:
-
-- final_test_performance.csv
-- robustness_report.csv
-
-## Important Limitations
-
-- GC=F is a gold futures proxy, not an official spot or MCX price feed.
-- Stored forecasts are historical test-period outputs, not live forecasts.
-- Future USD/INR movements are not forecast by the current conversion module.
-- Model predictions are estimates and are not guaranteed.
-- Prediction intervals from the initial calibration audit showed undercoverage and should not be treated as reliable confidence intervals.
-
-## Run Locally
-
-Install dependencies:
-
+```bash
 pip install -r requirements.txt
-
-Run the dashboard:
-
 streamlit run app.py
+```
 
-## Project Purpose
+## 👨‍💻 Developer
+ROKESH.S
 
-Educational, analytical and machine-learning research project.
+Artificial Intelligence and Machine Learning

@@ -4,8 +4,7 @@
 
 GoldSense AI is a machine learning-based research platform designed to analyze historical gold market data, forecast future gold prices across multiple time horizons, and estimate theoretical Indian 22K and 24K gold values.
 
-## 🚀 Live Dashboard
-Paste your Streamlit deployment URL here.
+
 
 ## ✨ Key Features
 - 1, 7, 30 and 90 trading-session forecasts
@@ -48,7 +47,4 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## 👨‍💻 Developer
-ROKESH.S
 
-Artificial Intelligence and Machine Learning
